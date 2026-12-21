@@ -18,13 +18,42 @@ Seluruh ekosistem aplikasi ini menggabungkan orkestrasi AI *multi-provider* (Clo
 
 ## Unduh Aplikasi (APK Siap Instal)
 
-[![Download APK](https://img.shields.io/badge/Download-app--debug.apk%20(1.62%20GiB)-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/download/v1.0-debug/app-debug.apk)
-[![GitHub Release](https://img.shields.io/badge/Release-v1.0--debug-00E5FF?style=for-the-badge&logo=github)](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/tag/v1.0-debug)
+[![Download APK](https://img.shields.io/badge/Download-app--debug.apk%20(1.63%20GiB)-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/download/v1.1-debug/app-debug.apk)
+[![GitHub Release](https://img.shields.io/badge/Release-v1.1--debug-00E5FF?style=for-the-badge&logo=github)](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/tag/v1.1-debug)
+[![Demo Video](https://img.shields.io/badge/Watch-Demo%20Reel%20(31s)-FF2E93?style=for-the-badge&logo=youtube&logoColor=white)](docs/demo/zoz-router-demo.mp4)
 
-- **Berkas**: `app-debug.apk` (`1.660,96 MB` / `1,62 GiB`)
-- **Halaman Rilis**: [Releases `v1.0-debug`](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/tag/v1.0-debug)
-- **Tautan Unduh Langsung**: [`app-debug.apk`](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/download/v1.0-debug/app-debug.apk)
+- **Berkas**: `app-debug.apk` (`1.664,26 MB` / `1,63 GiB`) — **Debug APK** terbaru
+- **Halaman Rilis**: [Releases `v1.1-debug`](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/tag/v1.1-debug)
+- **Tautan Unduh Langsung**: [`app-debug.apk`](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/download/v1.1-debug/app-debug.apk)
 - **Target Perangkat**: Android 10+ (API 29–37), arsitektur `arm64-v8a` — sudah menyertakan seluruh model *on-device* (Whisper STT, NLLB Translate, E5-Small Embeddings, TTS suara lokal, dan library dokumen/audio).
+
+---
+
+## Video Demo Penggunaan (Showcase Reel)
+
+Klik poster di bawah untuk memutar atau mengunduh video demo penggunaan **Z21 Router** (`31,6 detik`, `1080×1920`, H.264/AAC, `2,75 MB`) langsung dari perangkat Android asli:
+
+<p align="center">
+  <a href="docs/demo/zoz-router-demo.mp4">
+    <img src="docs/demo/demo-poster.png" alt="Putar Video Demo Z21 Router — Created by Zozi Atul Azimi" width="320" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/demo/zoz-router-demo.mp4"><strong>▶ Tonton / Unduh Video Demo (repo)</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/download/v1.1-debug/zoz-router-demo.mp4"><strong>⬇ Unduh Video (GitHub Release)</strong></a>
+</p>
+
+**Isi Klip di Dalam Video (`01`–`08`):**
+1. **Home & Auto Router** — Antarmuka utama *multi-provider* + dock `ZOZ` / `Z21`
+2. **Katalog Model AI** — Pilihan ratusan model dengan **logo asli brand/provider**
+3. **Lampiran & Studio AI Tools** — Desain *pink-purple* baru dengan kartu diagonal AI & lampiran heksagonal
+4. **Text-to-Audio MP3 Studio** — HUD ungu→cyan, input grid cyan, dan CTA waveform MP3
+5. **Gerbang QR & Remote Terminal** — Koneksi aman Cloudflare Tunnel *(URL tunnel disamarkan untuk privasi)*
+6. **Live Call AI (Voice-Only)** — Dial holografik cyan 120-tick + orb waveform fokus suara
+7. **Karakter Maskot Animasi** — Pilihan avatar maskot mengambang & Floating HUD Toolbar
+8. **PowerShell ConPTY Live** — Sesi terminal Windows bersih yang dikendalikan langsung dari Android
 
 ---
 
@@ -41,7 +70,7 @@ Antarmuka utama dengan **Auto Router** cerdas (menggabungkan *Ollama Cloud*, *Op
 </p>
 
 ### 2. Katalog Model AI Multi-Provider (Ollama + OpenRouter + Offline)
-Pemilih dan katalog model real-time dengan dukungan ratusan model dari **Ollama Cloud**, **OpenRouter**, serta **Offline Engine** (LiteRT-LM / Gemma) lengkap dengan filter kategori (*Free*, *Reasoning*, *Fast*, *Flagship*), favorit, pin model, dan input custom model ID.
+Pemilih dan katalog model real-time dengan dukungan ratusan model dari **Ollama Cloud**, **OpenRouter**, serta **Offline Engine** (LiteRT-LM / Gemma) lengkap dengan **logo asli brand/provider**, filter kategori (*Free*, *Reasoning*, *Fast*, *Flagship*), favorit, dan pin model.
 
 <p align="center">
   <img src="docs/screenshots/02-model-catalog.png" alt="Katalog Model AI" width="320" />
@@ -113,8 +142,9 @@ Selain layar-layar utama di atas, **Z21 Router** karya **Zozi Atul Azimi** juga 
 
 ## Catatan Rilis & Distribusi
 
-- Branch `main` difokuskan pada dokumentasi **README**, bukti tangkapan layar nyata (`docs/screenshots/`), dan tautan distribusi **APK siap instal** di [GitHub Releases (`v1.0-debug`)](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/tag/v1.0-debug).
-- Karena ukuran `app-debug.apk` mencapai **1,62 GiB** (berkat integrasi penuh model AI *offline/on-device* di dalam aplikasi) dan melebihi kuota gratis Git LFS (1 GiB), APK didistribusikan melalui **GitHub Releases** yang mendukung berkas hingga **2 GiB** secara gratis.
+- Branch `main` difokuskan pada dokumentasi **README**, video demo (`docs/demo/zoz-router-demo.mp4`), bukti tangkapan layar nyata (`docs/screenshots/`), dan tautan distribusi **debug APK siap instal** di [GitHub Releases (`v1.1-debug`)](https://github.com/Zozi0999/Z21-router-Zoz-Router-Android-Version/releases/tag/v1.1-debug).
+- Rilis sebelumnya (`v1.0-debug`) tetap tersedia di halaman Releases.
+- Karena ukuran `app-debug.apk` mencapai **1,63 GiB** (berkat integrasi penuh model AI *offline/on-device* di dalam aplikasi) dan melebihi kuota gratis Git LFS (1 GiB), APK didistribusikan melalui **GitHub Releases** yang mendukung berkas hingga **2 GiB** secara gratis.
 
 ---
 
